@@ -3,6 +3,11 @@
 Simulates demand paging with six page-replacement algorithms and visualises the
 physical frames as chips on an animated 3D RAM module.
 
+
+## Application Preview
+
+![RAMSim Main Window](screenshots/main-window.png)
+
 ## Algorithms
 1. FIFO
 2. LRU
